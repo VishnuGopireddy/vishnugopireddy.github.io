@@ -95,7 +95,7 @@ code {
 }
 
 .container {
-  width: min(1020px, calc(100% - 2.5rem));
+  width: min(1240px, calc(100% - 2.5rem));
   margin-inline: auto;
 }
 
@@ -552,7 +552,7 @@ code {
 
 /* Sections */
 .section {
-  padding: 3.75rem 0;
+  padding: 3rem 0;
   border-top: 1px solid var(--border);
   background: var(--bg);
 }
@@ -568,7 +568,7 @@ code {
 }
 
 .section-head {
-  margin-bottom: 1.85rem;
+  margin-bottom: 1.45rem;
 }
 
 .section-kicker {
@@ -919,7 +919,7 @@ code {
 
 .role-layout {
   display: grid;
-  grid-template-columns: 1.35fr 0.95fr;
+  grid-template-columns: 1.55fr 0.85fr;
   gap: 1.35rem;
   align-items: start;
 }
