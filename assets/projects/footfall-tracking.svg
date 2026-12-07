@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" role="img" aria-label="CCTV Footfall Detection and Tracking diagram">
+  <rect width="360" height="180" fill="#f4f4f5"/>
+  <rect x="30" y="26" width="300" height="128" rx="8" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5"/>
+  <line x1="44" y1="118" x2="316" y2="118" stroke="#18181b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="258" y="134" font-family="monospace" font-size="8" fill="#52525b">COUNT LINE</text>
+  <rect x="76" y="54" width="42" height="58" rx="3" fill="none" stroke="#18181b" stroke-width="1.8"/>
+  <text x="97" y="48" text-anchor="middle" font-family="monospace" font-size="8" fill="#18181b">ID:04</text>
+  <path d="M97 112 C102 128, 118 134, 130 142" fill="none" stroke="#71717a" stroke-width="1.6"/>
+  <rect x="172" y="48" width="44" height="62" rx="3" fill="none" stroke="#18181b" stroke-width="1.8"/>
+  <text x="194" y="42" text-anchor="middle" font-family="monospace" font-size="8" fill="#18181b">ID:07</text>
+  <path d="M194 110 C194 126, 186 134, 178 142" fill="none" stroke="#71717a" stroke-width="1.6"/>
+  <rect x="252" y="40" width="64" height="22" rx="4" fill="#18181b"/>
+  <text x="284" y="54" text-anchor="middle" font-family="monospace" font-size="8" fill="#ffffff">&gt;92% ACC</text>
+</svg>

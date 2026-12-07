@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" role="img" aria-label="Intelligent Character Recognition diagram">
+  <rect width="360" height="180" fill="#f4f4f5"/>
+  <rect x="28" y="32" width="136" height="116" rx="8" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5"/>
+  <text x="42" y="54" font-family="monospace" font-size="9" fill="#71717a">HANDWRITTEN SCAN</text>
+  <rect x="42" y="66" width="52" height="22" rx="3" fill="none" stroke="#18181b" stroke-width="1.6"/>
+  <rect x="102" y="66" width="46" height="22" rx="3" fill="none" stroke="#18181b" stroke-width="1.6"/>
+  <rect x="42" y="98" width="74" height="22" rx="3" fill="none" stroke="#52525b" stroke-width="1.4"/>
+  <path d="M48 79 Q58 72 68 79 T88 77" fill="none" stroke="#52525b" stroke-width="1.6"/>
+  <path d="M108 79 Q120 71 142 78" fill="none" stroke="#52525b" stroke-width="1.6"/>
+  <path d="M48 111 Q75 103 108 110" fill="none" stroke="#52525b" stroke-width="1.6"/>
+  <path d="M170 90 H194" stroke="#71717a" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <rect x="200" y="38" width="132" height="104" rx="8" fill="#18181b"/>
+  <text x="266" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#ffffff">FPN + CNN</text>
+  <text x="266" y="86" text-anchor="middle" font-family="monospace" font-size="9" fill="#a1a1aa">Levenshtein</text>
+  <rect x="224" y="102" width="84" height="24" rx="5" fill="#27272a" stroke="#52525b"/>
+  <text x="266" y="118" text-anchor="middle" font-family="monospace" font-size="10" fill="#ffffff">CER: 12%</text>
+</svg>

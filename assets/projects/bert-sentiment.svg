@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" role="img" aria-label="BERT Sentiment Analysis diagram">
+  <rect width="360" height="180" fill="#f4f4f5"/>
+  <rect x="24" y="28" width="96" height="124" rx="8" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5"/>
+  <text x="36" y="50" font-family="monospace" font-size="10" fill="#71717a">[CLS] TOKENS</text>
+  <rect x="36" y="64" width="72" height="10" rx="3" fill="#e4e4e7"/>
+  <rect x="36" y="82" width="58" height="10" rx="3" fill="#e4e4e7"/>
+  <rect x="36" y="100" width="66" height="10" rx="3" fill="#e4e4e7"/>
+  <rect x="36" y="118" width="44" height="10" rx="3" fill="#e4e4e7"/>
+  <path d="M126 90 H150" stroke="#71717a" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <rect x="154" y="42" width="72" height="96" rx="8" fill="#18181b"/>
+  <text x="190" y="86" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">BERT</text>
+  <text x="190" y="104" text-anchor="middle" font-family="monospace" font-size="9" fill="#a1a1aa">12-Layer</text>
+  <path d="M232 90 H256" stroke="#71717a" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <rect x="260" y="44" width="76" height="92" rx="8" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5"/>
+  <text x="272" y="66" font-family="monospace" font-size="9" fill="#71717a">LOGITS</text>
+  <rect x="272" y="78" width="52" height="14" rx="3" fill="#18181b"/>
+  <text x="276" y="88" font-family="monospace" font-size="8" fill="#ffffff">POS 93.4%</text>
+  <rect x="272" y="100" width="22" height="14" rx="3" fill="#d4d4d8"/>
+  <text x="276" y="110" font-family="monospace" font-size="8" fill="#52525b">NEG</text>
+</svg>

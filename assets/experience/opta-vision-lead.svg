@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 175" width="480" height="175" role="img" aria-label="Opta Vision tracking data flowing into Tracking Correction and Event Sync branches">
+  <rect width="480" height="175" rx="8" fill="#f8f8f9"/>
+
+  <!-- Left: Tracking Data Block -->
+  <rect x="10" y="14" width="212" height="147" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.3"/>
+  <text x="116" y="33" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="bold" fill="#18181b">TRACKING DATA</text>
+
+  <rect x="18" y="43" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="49" y="60" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Calibration</text>
+
+  <rect x="85" y="43" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="116" y="60" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Detection</text>
+
+  <rect x="152" y="43" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="183" y="60" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Tracking</text>
+
+  <rect x="18" y="76" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="49" y="93" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Team ID</text>
+
+  <rect x="85" y="76" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="116" y="93" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Jersey OCR</text>
+
+  <rect x="152" y="76" width="62" height="27" rx="4" fill="#f4f4f5" stroke="#d4d4d8"/>
+  <text x="183" y="93" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Player ID</text>
+
+  <rect x="18" y="111" width="196" height="34" rx="4" fill="#f4f4f5" stroke="#a1a1aa"/>
+  <text x="116" y="131" text-anchor="middle" font-family="monospace" font-size="7.5" font-weight="bold" fill="#18181b">AI Events (Geo Vision)</text>
+
+  <!-- Split Arrows to Parallel Branches -->
+  <path d="M222 87 H232 V52 H242" fill="none" stroke="#71717a" stroke-width="1.5"/>
+  <path d="M232 87 V122 H242" fill="none" stroke="#71717a" stroke-width="1.5"/>
+
+  <!-- Branch 1: Tracking Correction -->
+  <rect x="242" y="24" width="120" height="56" rx="6" fill="#18181b"/>
+  <text x="302" y="47" text-anchor="middle" font-family="monospace" font-size="7.8" font-weight="bold" fill="#ffffff">TRACKING CORRECTION</text>
+  <text x="302" y="63" text-anchor="middle" font-family="monospace" font-size="7" fill="#d4d4d8">Gallery &amp; Team Refine</text>
+
+  <!-- Branch 2: Event Sync -->
+  <rect x="242" y="94" width="120" height="56" rx="6" fill="#18181b"/>
+  <text x="302" y="117" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#ffffff">EVENT SYNC</text>
+  <text x="302" y="133" text-anchor="middle" font-family="monospace" font-size="7" fill="#d4d4d8">video_time_ms Align</text>
+
+  <!-- Converging Arrows to Output -->
+  <path d="M362 52 H371 V87 H380" fill="none" stroke="#71717a" stroke-width="1.5"/>
+  <path d="M362 122 H371 V87" fill="none" stroke="#71717a" stroke-width="1.5"/>
+
+  <!-- Right: Opta Vision Output -->
+  <rect x="380" y="28" width="90" height="118" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="1.4"/>
+  <text x="425" y="52" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="bold" fill="#18181b">OPTA VISION</text>
+  <text x="425" y="71" text-anchor="middle" font-family="monospace" font-size="7" fill="#52525b">Synced Tracking</text>
+  <text x="425" y="83" text-anchor="middle" font-family="monospace" font-size="7" fill="#52525b">+ Event Dataset</text>
+  <line x1="391" y1="96" x2="459" y2="96" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="425" y="114" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Reduced Manual</text>
+  <text x="425" y="126" text-anchor="middle" font-family="monospace" font-size="7" fill="#18181b">Workflow</text>
+</svg>
