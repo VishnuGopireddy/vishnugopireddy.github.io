@@ -8,6 +8,23 @@
   <meta property="og:title" content="Vishnu Vardhan Reddy — Applied AI | Computer Vision &amp; Agentic AI" />
   <meta property="og:description" content="Senior Applied AI Engineer shipping production Computer Vision, Multimodal, LLM, and Agentic AI systems." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vishnugopireddy.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#16181b" />
+  <link rel="canonical" href="https://vishnugopireddy.github.io/" />
+  <script>
+    /* Runs before first paint: apply saved or OS theme (no flash) and enable JS-only reveal styles. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      var t = null;
+      try { t = localStorage.getItem("portfolio-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      d.setAttribute("data-theme", t);
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
@@ -53,7 +70,7 @@
 
     <nav class="sidebar-drawer" id="navLinks" aria-label="Primary navigation">
       <div class="sidebar-links">
-        <a href="#top" class="active-link">About Me</a>
+        <a href="#top" class="active-link">Home</a>
         <a href="#about">Core Focus</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
@@ -109,10 +126,10 @@
     <section class="hero-banner" id="top">
       <div class="container hero">
       <div class="hero-content reveal">
-        <p class="hero-eyebrow">Senior Applied AI Engineer &middot; 6+ Years in Production</p>
+        <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Senior Applied AI Engineer &middot; 6+ Years in Production</p>
 
         <h1 class="hero-title">
-          Vishnu Vardhan Reddy
+          Vishnu Vardhan <span class="title-accent">Reddy</span>
         </h1>
 
         <p class="hero-subtitle">
@@ -120,7 +137,7 @@
         </p>
 
         <p class="hero-summary">
-          Senior Applied AI Engineer with 6+ years of production experience shipping high-accuracy Computer Vision, Deep Learning, and Multimodal AI systems at scale, backed by an Executive PG Certificate in Generative AI &amp; Agentic AI from IIT Kharagpur. I lead ML teams and build end-to-end workflows spanning broadcast and edge vision, VLMs, LLMs, PEFT/LoRA fine-tuning, RAG, and agentic orchestration.
+          I ship high-accuracy Computer Vision, Deep Learning, and Multimodal AI systems at scale, lead ML teams, and build end-to-end workflows spanning broadcast and edge vision, VLMs, LLMs, PEFT/LoRA fine-tuning, RAG, and agentic orchestration. Currently pursuing an Executive PG Certificate in Generative &amp; Agentic AI at IIT Kharagpur.
         </p>
 
         <div class="hero-actions">
@@ -131,7 +148,7 @@
           </button>
         </div>
 
-        <div class="social-row" aria-label="External profiles">
+        <div class="social-row" role="group" aria-label="External profiles">
           <a href="https://github.com/VishnuGopireddy" target="_blank" rel="noopener noreferrer" class="social-chip">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
             GitHub
@@ -183,6 +200,13 @@
           </div>
         </div>
       </aside>
+
+      <ul class="hero-stats reveal" aria-label="Career highlights">
+        <li><span class="stat-num">6+</span><span class="stat-label">Years shipping production AI</span></li>
+        <li><span class="stat-num">55+</span><span class="stat-label">Football leagues processed</span></li>
+        <li><span class="stat-num">1</span><span class="stat-label">US patent application</span></li>
+        <li><span class="stat-num">3</span><span class="stat-label">Springer publications</span></li>
+      </ul>
       </div>
     </section>
 
@@ -237,7 +261,7 @@
       </div>
 
       <!-- Interactive Career Progression Track -->
-      <div class="career-nav reveal" aria-label="Interactive career progression">
+      <div class="career-nav reveal" role="group" aria-label="Interactive career progression">
         <div class="career-nav-top">
           <div class="career-filters" role="group" aria-label="Filter career roles">
             <button type="button" class="career-pill active" data-role-filter="all" aria-pressed="true">All Roles (6+ yrs)</button>
@@ -250,35 +274,35 @@
               Stats Perform II
             </button>
             <button type="button" class="career-pill" data-role-filter="einsite" aria-pressed="false">
-              <img src="assets/logos/einsite.png" alt="" class="pill-logo" width="16" height="16" />
+              <img src="assets/logos/einsite.webp" alt="" class="pill-logo" width="16" height="16" />
               Einsite
             </button>
             <button type="button" class="career-pill" data-role-filter="idrbt" aria-pressed="false">
-              <img src="assets/logos/idrbt.png" alt="" class="pill-logo" width="16" height="16" />
+              <img src="assets/logos/idrbt.webp" alt="" class="pill-logo" width="16" height="16" />
               IDRBT
             </button>
           </div>
           <button type="button" class="btn btn-ghost btn-sm" id="toggleAllRolesBtn">Collapse Details</button>
         </div>
 
-        <div class="progression-track" aria-label="Chronological career span">
-          <button type="button" class="track-segment" data-role-filter="idrbt" style="--span: 14;">
+        <div class="progression-track" role="group" aria-label="Chronological career span">
+          <button type="button" class="track-segment" data-role-filter="idrbt" aria-pressed="false" style="--span: 14;">
             <span class="seg-top">
-              <img src="assets/logos/idrbt.png" alt="IDRBT logo" class="seg-logo" width="22" height="22" />
+              <img src="assets/logos/idrbt.webp" alt="IDRBT logo" class="seg-logo" width="22" height="22" />
               <span class="seg-year">2019&ndash;20</span>
             </span>
             <span class="seg-bar"></span>
             <span class="seg-label">IDRBT &middot; R&amp;D</span>
           </button>
-          <button type="button" class="track-segment" data-role-filter="einsite" style="--span: 19;">
+          <button type="button" class="track-segment" data-role-filter="einsite" aria-pressed="false" style="--span: 19;">
             <span class="seg-top">
-              <img src="assets/logos/einsite.png" alt="Einsite logo" class="seg-logo" width="22" height="22" />
+              <img src="assets/logos/einsite.webp" alt="Einsite logo" class="seg-logo" width="22" height="22" />
               <span class="seg-year">2020&ndash;22</span>
             </span>
             <span class="seg-bar"></span>
             <span class="seg-label">Einsite &middot; Edge CV</span>
           </button>
-          <button type="button" class="track-segment" data-role-filter="cv2" style="--span: 22;">
+          <button type="button" class="track-segment" data-role-filter="cv2" aria-pressed="false" style="--span: 22;">
             <span class="seg-top">
               <img src="assets/logos/stats-perform.png" alt="Stats Perform logo" class="seg-logo" width="22" height="22" />
               <span class="seg-year">2022&ndash;23</span>
@@ -286,7 +310,7 @@
             <span class="seg-bar"></span>
             <span class="seg-label">Stats Perform &middot; CV II</span>
           </button>
-          <button type="button" class="track-segment" data-role-filter="lead" style="--span: 36;">
+          <button type="button" class="track-segment" data-role-filter="lead" aria-pressed="false" style="--span: 36;">
             <span class="seg-top">
               <img src="assets/logos/stats-perform.png" alt="Stats Perform logo" class="seg-logo" width="22" height="22" />
               <span class="seg-year">2023&ndash;Present</span>
@@ -312,14 +336,14 @@
               </div>
               <div class="timeline-meta-actions">
                 <span class="timeline-date">Nov 2023 &ndash; Present</span>
-                <button type="button" class="role-toggle" aria-expanded="true" aria-label="Toggle role details">
+                <button type="button" class="role-toggle" aria-expanded="true" aria-controls="role-body-lead" aria-label="Details: Computer Vision Engineer III">
                   <span class="toggle-text">Details</span>
                   <span class="toggle-icon" aria-hidden="true">&minus;</span>
                 </button>
               </div>
             </div>
 
-            <div class="kpi-strip" aria-label="Role highlights">
+            <div class="kpi-strip" role="group" aria-label="Role highlights">
               <span>55+ leagues &middot; uniform quality</span>
               <span>55% auto-sync (&minus;40% manual time)</span>
               <span>80% mAP Geo Vision</span>
@@ -327,7 +351,7 @@
               <span>98% Team ID &middot; 92% Player ID</span>
             </div>
 
-            <div class="role-body">
+            <div class="role-body" id="role-body-lead">
               <div class="role-layout">
                 <div>
                   <p class="role-summary">
@@ -355,7 +379,7 @@
         <!-- Role 2 -->
         <article class="timeline-item reveal" data-role="cv2">
           <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card is-open">
+          <div class="timeline-card">
             <div class="timeline-top">
               <div class="role-heading">
                 <img src="assets/logos/stats-perform.png" alt="Stats Perform logo" class="company-logo" width="44" height="44" />
@@ -366,21 +390,21 @@
               </div>
               <div class="timeline-meta-actions">
                 <span class="timeline-date">Jan 2022 &ndash; Oct 2023</span>
-                <button type="button" class="role-toggle" aria-expanded="true" aria-label="Toggle role details">
+                <button type="button" class="role-toggle" aria-expanded="false" aria-controls="role-body-cv2" aria-label="Details: Computer Vision Engineer II">
                   <span class="toggle-text">Details</span>
-                  <span class="toggle-icon" aria-hidden="true">&minus;</span>
+                  <span class="toggle-icon" aria-hidden="true">+</span>
                 </button>
               </div>
             </div>
 
-            <div class="kpi-strip" aria-label="Role highlights">
+            <div class="kpi-strip" role="group" aria-label="Role highlights">
               <span>&minus;60% annotation time</span>
               <span>+20+ leagues (low-mount calib)</span>
               <span>TensorRT &amp; Re-ID Tracking</span>
               <span>92% Few-Shot Player ID</span>
             </div>
 
-            <div class="role-body">
+            <div class="role-body" id="role-body-cv2">
               <div class="role-layout">
                 <div>
                   <p class="role-summary">
@@ -405,10 +429,10 @@
         <!-- Role 3 -->
         <article class="timeline-item reveal" data-role="einsite">
           <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card is-open">
+          <div class="timeline-card">
             <div class="timeline-top">
               <div class="role-heading">
-                <img src="assets/logos/einsite.png" alt="Einsite logo" class="company-logo" width="44" height="44" />
+                <img src="assets/logos/einsite.webp" alt="Einsite logo" class="company-logo" width="44" height="44" />
                 <div>
                   <h3>Computer Vision Engineer</h3>
                   <p class="company"><a href="https://www.einsite.com/" target="_blank" rel="noopener noreferrer">Einsite (Invento Labs)</a> &middot; Hyderabad</p>
@@ -416,21 +440,21 @@
               </div>
               <div class="timeline-meta-actions">
                 <span class="timeline-date">Jul 2020 &ndash; Jan 2022</span>
-                <button type="button" class="role-toggle" aria-expanded="true" aria-label="Toggle role details">
+                <button type="button" class="role-toggle" aria-expanded="false" aria-controls="role-body-einsite" aria-label="Details: Computer Vision Engineer at Einsite">
                   <span class="toggle-text">Details</span>
-                  <span class="toggle-icon" aria-hidden="true">&minus;</span>
+                  <span class="toggle-icon" aria-hidden="true">+</span>
                 </button>
               </div>
             </div>
 
-            <div class="kpi-strip" aria-label="Role highlights">
+            <div class="kpi-strip" role="group" aria-label="Role highlights">
               <span>Construction &amp; Mining</span>
               <span>Vehicle Productivity CV</span>
               <span>Intel NCS + OpenVINO</span>
               <span>.SRT Metadata Encoding</span>
             </div>
 
-            <div class="role-body">
+            <div class="role-body" id="role-body-einsite">
               <div class="role-layout">
                 <div>
                   <p class="role-summary">
@@ -454,31 +478,31 @@
         <!-- Role 4 -->
         <article class="timeline-item reveal" data-role="idrbt">
           <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card is-open">
+          <div class="timeline-card">
             <div class="timeline-top">
               <div class="role-heading">
-                <img src="assets/logos/idrbt.png" alt="IDRBT logo" class="company-logo" width="44" height="44" />
+                <img src="assets/logos/idrbt.webp" alt="IDRBT logo" class="company-logo" width="44" height="44" />
                 <div>
                   <h3>Deep Learning Researcher</h3>
-                  <p class="company"><a href="http://idrbt.ac.in/" target="_blank" rel="noopener noreferrer">IDRBT</a> (under Prof. V. Ravi) &middot; Hyderabad</p>
+                  <p class="company"><a href="https://idrbt.ac.in/" target="_blank" rel="noopener noreferrer">IDRBT</a> (under Prof. V. Ravi) &middot; Hyderabad</p>
                 </div>
               </div>
               <div class="timeline-meta-actions">
                 <span class="timeline-date">May 2019 &ndash; Jun 2020</span>
-                <button type="button" class="role-toggle" aria-expanded="true" aria-label="Toggle role details">
+                <button type="button" class="role-toggle" aria-expanded="false" aria-controls="role-body-idrbt" aria-label="Details: Deep Learning Researcher">
                   <span class="toggle-text">Details</span>
-                  <span class="toggle-icon" aria-hidden="true">&minus;</span>
+                  <span class="toggle-icon" aria-hidden="true">+</span>
                 </button>
               </div>
             </div>
 
-            <div class="kpi-strip" aria-label="Role highlights">
+            <div class="kpi-strip" role="group" aria-label="Role highlights">
               <span>3 Springer Publications</span>
               <span>Bank Cheque OCR / ICR</span>
               <span>FaceNet &amp; PySpark</span>
             </div>
 
-            <div class="role-body">
+            <div class="role-body" id="role-body-idrbt">
               <div class="role-layout">
                 <div>
                   <p class="role-summary">
@@ -523,6 +547,7 @@
       <!-- Featured Spotlight -->
       <article class="featured-project reveal" data-category="genai">
         <div class="featured-header">
+          <span class="featured-badge">FLAGSHIP PROJECT</span>
           <span class="featured-meta">Python &middot; LangGraph &middot; FastAPI</span>
         </div>
         <div class="featured-grid">
@@ -826,7 +851,7 @@
       <div class="edu-grid">
         <article class="edu-card reveal">
           <div class="edu-top">
-            <img src="assets/logos/iitkgp.svg" alt="IIT Kharagpur logo" class="edu-logo" width="46" height="46" />
+            <img src="assets/logos/iitkgp.webp" alt="IIT Kharagpur logo" class="edu-logo" width="46" height="46" />
             <div>
               <span class="edu-date">Mar 2026 &ndash; Jan 2027</span>
               <h3>IIT Kharagpur</h3>
@@ -838,7 +863,7 @@
 
         <article class="edu-card reveal">
           <div class="edu-top">
-            <img src="assets/logos/uoh.png" alt="University of Hyderabad logo" class="edu-logo" width="46" height="46" />
+            <img src="assets/logos/uoh.webp" alt="University of Hyderabad logo" class="edu-logo" width="46" height="46" />
             <div>
               <span class="edu-date">Jun 2018 &ndash; Jul 2020</span>
               <h3>University of Hyderabad</h3>
@@ -850,7 +875,7 @@
 
         <article class="edu-card reveal">
           <div class="edu-top">
-            <img src="assets/logos/gitam.png" alt="GITAM University logo" class="edu-logo" width="46" height="46" />
+            <img src="assets/logos/gitam.webp" alt="GITAM University logo" class="edu-logo" width="46" height="46" />
             <div>
               <span class="edu-date">Jun 2013 &ndash; Apr 2017</span>
               <h3>GITAM University, Visakhapatnam</h3>
